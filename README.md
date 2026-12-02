@@ -65,11 +65,9 @@
 <h3 class="section-subtitle>Книжковий рай</h3>
 <h3 class="section-title footer-title">Приєднуйтесь до нашої спільноти</h3>
 <p class="footer-text"><span class="footer-text-main">Підпишіться на нашу розсилку, щоб отримувати
-останні новини про новинки, ексклюзивні пропозиції та багато іншого. </span><br> Для запитів, будь
-номером (+380) 123-456-789</p>
-ласка, зв'яжіться з нами за
+останні новини про новинки, ексклюзивні пропозиції та багато іншого. </span><br> Для запитів, будь ласка, зв'яжіться з нами за номером (+380) 123-456-789 </p>
 <form action="" class="footer-form">
-<p class="form-title">м'я</p>
+<p class="form-title">Ім'я</p>
 <input type="text" id="name" class="form-input">
 <p class="form-title">Електронна пошта</p>
 <input type="email" id="email" class="form-input">
