@@ -96,41 +96,51 @@ justify-content: center;
 align-items: center;
 flex-direction: column;
 }
-.third-section-books{
-display: flex;
-justify-content: center;
-align-items: center;
-flex-wrap: wrap;
-margin-top: 50px;
-margin-bottom: 50px;
+.third-section-books {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    gap: 30px;
+    margin-top: 50px;
+    margin-bottom: 50px;
 }
-.third-section-book{
-display: flex;
-flex-direction: column;
-justify-content: center;
-align-items: center;
-margin: 10px 20px;
+
+.third-section-book {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 22%;
+    margin: 10px 0;
 }
-.book-img{
-height: 200px;
+
+.book-img {
+    height: 200px;
+    width: auto;
+    object-fit: contain;
 }
-.book-title{
-margin-top: 10px;
-margin-bottom: 5px;
-color: #556b2f;
-font-size: 22px;
-font-weight: bold;
+
+.book-title {
+    margin-top: 10px;
+    margin-bottom: 5px;
+    color: #556b2f;
+    font-size: 22px;
+    font-weight: bold;
 }
-.book-author{
-margin-top: 2px;
-margin-bottom: 2px;
-color: #666;
+
+.book-author {
+    margin-top: 2px;
+    margin-bottom: 2px;
+    color: #666;
 }
-.book-price{
-margin: 0;
-color: #8fbc8f;
-font-size: 20px;
-font-weight: bold;
+
+.book-price {
+    margin: 0;
+    color: #8fbc8f;
+    font-size: 20px;
+    font-weight: bold;
 }
 .footer{
 padding-top: 100px;
